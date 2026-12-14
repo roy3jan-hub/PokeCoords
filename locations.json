@@ -1,0 +1,81 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-14T00:00:00Z",
+  "locations": [
+    { "id": "as_pagopago_harbor", "timezone": "Pacific/Pago_Pago", "utc_offset": "UTC-11", "city": "帕果帕果", "country": "美屬薩摩亞", "name": "帕果帕果港口區", "lat": -14.2794, "lng": -170.7009, "tags": ["熱門"], "hot_score": 42 },
+    { "id": "nu_alofi_center", "timezone": "Pacific/Niue", "utc_offset": "UTC-11", "city": "阿洛菲", "country": "紐埃", "name": "阿洛菲市中心", "lat": -19.0544, "lng": -169.9187, "tags": ["熱門"], "hot_score": 30 },
+
+    { "id": "us_honolulu_waikiki", "timezone": "Pacific/Honolulu", "utc_offset": "UTC-10", "city": "檀香山", "country": "美國", "name": "威基基海灘", "lat": 21.2766, "lng": -157.8270, "tags": ["熱門", "密集補給站"], "hot_score": 88 },
+    { "id": "us_honolulu_alamoana", "timezone": "Pacific/Honolulu", "utc_offset": "UTC-10", "city": "檀香山", "country": "美國", "name": "阿拉莫阿那購物中心", "lat": 21.2913, "lng": -157.8434, "tags": ["密集補給站", "道館熱區"], "hot_score": 80 },
+
+    { "id": "us_anchorage_downtown", "timezone": "America/Anchorage", "utc_offset": "UTC-9", "city": "安克拉治", "country": "美國", "name": "安克拉治市中心", "lat": 61.2176, "lng": -149.8997, "tags": ["熱門"], "hot_score": 55 },
+
+    { "id": "us_la_santamonica", "timezone": "America/Los_Angeles", "utc_offset": "UTC-8", "city": "洛杉磯", "country": "美國", "name": "聖塔莫尼卡碼頭", "lat": 34.0094, "lng": -118.4973, "tags": ["熱門", "密集補給站"], "hot_score": 95 },
+    { "id": "us_sf_pier39", "timezone": "America/Los_Angeles", "utc_offset": "UTC-8", "city": "舊金山", "country": "美國", "name": "39 號碼頭", "lat": 37.8087, "lng": -122.4098, "tags": ["熱門", "密集補給站"], "hot_score": 92 },
+    { "id": "us_seattle_pikeplace", "timezone": "America/Los_Angeles", "utc_offset": "UTC-8", "city": "西雅圖", "country": "美國", "name": "派克市場", "lat": 47.6097, "lng": -122.3422, "tags": ["密集補給站"], "hot_score": 78 },
+
+    { "id": "us_denver_unionstation", "timezone": "America/Denver", "utc_offset": "UTC-7", "city": "丹佛", "country": "美國", "name": "丹佛聯合車站", "lat": 39.7527, "lng": -105.0003, "tags": ["熱門", "道館熱區"], "hot_score": 70 },
+
+    { "id": "us_chicago_millennium", "timezone": "America/Chicago", "utc_offset": "UTC-6", "city": "芝加哥", "country": "美國", "name": "千禧公園", "lat": 41.8826, "lng": -87.6226, "tags": ["熱門", "密集補給站", "活動場地"], "hot_score": 90 },
+    { "id": "mx_cdmx_zocalo", "timezone": "America/Mexico_City", "utc_offset": "UTC-6", "city": "墨西哥城", "country": "墨西哥", "name": "憲法廣場", "lat": 19.4326, "lng": -99.1332, "tags": ["熱門", "道館熱區"], "hot_score": 84 },
+
+    { "id": "us_nyc_centralpark", "timezone": "America/New_York", "utc_offset": "UTC-5", "city": "紐約", "country": "美國", "name": "中央公園", "lat": 40.7740, "lng": -73.9708, "tags": ["熱門", "密集補給站", "活動場地"], "hot_score": 99 },
+    { "id": "us_nyc_timessquare", "timezone": "America/New_York", "utc_offset": "UTC-5", "city": "紐約", "country": "美國", "name": "時代廣場", "lat": 40.7580, "lng": -73.9855, "tags": ["熱門", "道館熱區"], "hot_score": 93 },
+    { "id": "ca_toronto_cntower", "timezone": "America/Toronto", "utc_offset": "UTC-5", "city": "多倫多", "country": "加拿大", "name": "西恩塔周邊", "lat": 43.6426, "lng": -79.3871, "tags": ["熱門"], "hot_score": 76 },
+
+    { "id": "pr_oldsanjuan", "timezone": "America/Puerto_Rico", "utc_offset": "UTC-4", "city": "聖胡安", "country": "波多黎各", "name": "舊聖胡安", "lat": 18.4655, "lng": -66.1057, "tags": ["熱門", "密集補給站"], "hot_score": 66 },
+
+    { "id": "br_saopaulo_paulista", "timezone": "America/Sao_Paulo", "utc_offset": "UTC-3", "city": "聖保羅", "country": "巴西", "name": "保利斯塔大道", "lat": -23.5614, "lng": -46.6559, "tags": ["熱門", "密集補給站", "活動場地"], "hot_score": 91 },
+    { "id": "ar_buenosaires_obelisco", "timezone": "America/Argentina/Buenos_Aires", "utc_offset": "UTC-3", "city": "布宜諾斯艾利斯", "country": "阿根廷", "name": "方尖碑廣場", "lat": -34.6037, "lng": -58.3816, "tags": ["熱門", "道館熱區"], "hot_score": 79 },
+
+    { "id": "br_noronha_vila", "timezone": "America/Noronha", "utc_offset": "UTC-2", "city": "費爾南多迪諾羅尼亞", "country": "巴西", "name": "諾羅尼亞主村", "lat": -3.8540, "lng": -32.4240, "tags": ["熱門"], "hot_score": 28 },
+
+    { "id": "pt_pontadelgada_center", "timezone": "Atlantic/Azores", "utc_offset": "UTC-1", "city": "蓬塔德爾加達", "country": "葡萄牙（亞速爾）", "name": "蓬塔德爾加達港濱", "lat": 37.7412, "lng": -25.6756, "tags": ["熱門"], "hot_score": 40 },
+
+    { "id": "gb_london_trafalgar", "timezone": "Europe/London", "utc_offset": "UTC+0", "city": "倫敦", "country": "英國", "name": "特拉法加廣場", "lat": 51.5080, "lng": -0.1281, "tags": ["熱門", "密集補給站", "道館熱區"], "hot_score": 94 },
+    { "id": "pt_lisbon_comercio", "timezone": "Europe/Lisbon", "utc_offset": "UTC+0", "city": "里斯本", "country": "葡萄牙", "name": "商業廣場", "lat": 38.7078, "lng": -9.1365, "tags": ["熱門"], "hot_score": 72 },
+
+    { "id": "fr_paris_eiffel", "timezone": "Europe/Paris", "utc_offset": "UTC+1", "city": "巴黎", "country": "法國", "name": "艾菲爾鐵塔", "lat": 48.8584, "lng": 2.2945, "tags": ["熱門", "密集補給站"], "hot_score": 95 },
+    { "id": "es_barcelona_catalunya", "timezone": "Europe/Madrid", "utc_offset": "UTC+1", "city": "巴塞隆納", "country": "西班牙", "name": "加泰隆尼亞廣場", "lat": 41.3870, "lng": 2.1701, "tags": ["熱門", "密集補給站"], "hot_score": 86 },
+    { "id": "de_berlin_brandenburg", "timezone": "Europe/Berlin", "utc_offset": "UTC+1", "city": "柏林", "country": "德國", "name": "布蘭登堡門", "lat": 52.5163, "lng": 13.3777, "tags": ["熱門", "道館熱區"], "hot_score": 83 },
+
+    { "id": "gr_athens_syntagma", "timezone": "Europe/Athens", "utc_offset": "UTC+2", "city": "雅典", "country": "希臘", "name": "憲法廣場", "lat": 37.9755, "lng": 23.7348, "tags": ["熱門", "密集補給站"], "hot_score": 74 },
+
+    { "id": "tr_istanbul_taksim", "timezone": "Europe/Istanbul", "utc_offset": "UTC+3", "city": "伊斯坦堡", "country": "土耳其", "name": "塔克西姆廣場", "lat": 41.0370, "lng": 28.9850, "tags": ["熱門", "道館熱區"], "hot_score": 77 },
+    { "id": "ru_moscow_redsquare", "timezone": "Europe/Moscow", "utc_offset": "UTC+3", "city": "莫斯科", "country": "俄羅斯", "name": "紅場", "lat": 55.7539, "lng": 37.6208, "tags": ["熱門", "密集補給站"], "hot_score": 81 },
+
+    { "id": "ae_dubai_burjkhalifa", "timezone": "Asia/Dubai", "utc_offset": "UTC+4", "city": "杜拜", "country": "阿聯", "name": "哈里發塔周邊", "lat": 25.1972, "lng": 55.2744, "tags": ["熱門", "密集補給站"], "hot_score": 85 },
+
+    { "id": "uz_tashkent_amirtimur", "timezone": "Asia/Tashkent", "utc_offset": "UTC+5", "city": "塔什干", "country": "烏茲別克", "name": "帖木兒廣場", "lat": 41.3111, "lng": 69.2797, "tags": ["熱門"], "hot_score": 45 },
+
+    { "id": "in_mumbai_gateway", "timezone": "Asia/Kolkata", "utc_offset": "UTC+5:30", "city": "孟買", "country": "印度", "name": "印度門", "lat": 18.9220, "lng": 72.8347, "tags": ["熱門", "密集補給站"], "hot_score": 82 },
+
+    { "id": "kg_bishkek_alatoo", "timezone": "Asia/Bishkek", "utc_offset": "UTC+6", "city": "比斯凱克", "country": "吉爾吉斯", "name": "阿拉套廣場", "lat": 42.8765, "lng": 74.6040, "tags": ["熱門"], "hot_score": 38 },
+
+    { "id": "th_bangkok_siam", "timezone": "Asia/Bangkok", "utc_offset": "UTC+7", "city": "曼谷", "country": "泰國", "name": "暹羅商圈", "lat": 13.7462, "lng": 100.5347, "tags": ["熱門", "密集補給站", "道館熱區"], "hot_score": 89 },
+    { "id": "vn_hcmc_benthanh", "timezone": "Asia/Ho_Chi_Minh", "utc_offset": "UTC+7", "city": "胡志明市", "country": "越南", "name": "濱城市場", "lat": 10.7725, "lng": 106.6980, "tags": ["熱門", "密集補給站"], "hot_score": 73 },
+
+    { "id": "tw_taipei_101", "timezone": "Asia/Taipei", "utc_offset": "UTC+8", "city": "台北", "country": "台灣", "name": "台北 101／信義商圈", "lat": 25.0340, "lng": 121.5645, "tags": ["熱門", "密集補給站", "活動場地"], "hot_score": 96 },
+    { "id": "tw_taipei_ximending", "timezone": "Asia/Taipei", "utc_offset": "UTC+8", "city": "台北", "country": "台灣", "name": "西門町", "lat": 25.0422, "lng": 121.5081, "tags": ["熱門", "密集補給站", "道館熱區"], "hot_score": 94 },
+    { "id": "sg_gardensbythebay", "timezone": "Asia/Singapore", "utc_offset": "UTC+8", "city": "新加坡", "country": "新加坡", "name": "濱海灣花園", "lat": 1.2816, "lng": 103.8636, "tags": ["熱門", "密集補給站", "活動場地"], "hot_score": 92 },
+
+    { "id": "jp_tokyo_shibuya", "timezone": "Asia/Tokyo", "utc_offset": "UTC+9", "city": "東京", "country": "日本", "name": "澀谷站前熱區", "lat": 35.6595, "lng": 139.7004, "tags": ["熱門", "密集補給站"], "hot_score": 98 },
+    { "id": "jp_osaka_dotonbori", "timezone": "Asia/Tokyo", "utc_offset": "UTC+9", "city": "大阪", "country": "日本", "name": "道頓堀", "lat": 34.6687, "lng": 135.5013, "tags": ["熱門", "密集補給站", "道館熱區"], "hot_score": 93 },
+    { "id": "kr_seoul_myeongdong", "timezone": "Asia/Seoul", "utc_offset": "UTC+9", "city": "首爾", "country": "韓國", "name": "明洞", "lat": 37.5636, "lng": 126.9827, "tags": ["熱門", "密集補給站"], "hot_score": 87 },
+
+    { "id": "au_adelaide_rundle", "timezone": "Australia/Adelaide", "utc_offset": "UTC+9:30", "city": "阿得雷德", "country": "澳洲", "name": "朗德爾購物街", "lat": -34.9227, "lng": 138.6020, "tags": ["密集補給站"], "hot_score": 58 },
+
+    { "id": "au_sydney_operahouse", "timezone": "Australia/Sydney", "utc_offset": "UTC+10", "city": "雪梨", "country": "澳洲", "name": "雪梨歌劇院／環形碼頭", "lat": -33.8568, "lng": 151.2153, "tags": ["熱門", "密集補給站", "活動場地"], "hot_score": 91 },
+    { "id": "au_brisbane_southbank", "timezone": "Australia/Brisbane", "utc_offset": "UTC+10", "city": "布里斯本", "country": "澳洲", "name": "南岸公園", "lat": -27.4810, "lng": 153.0234, "tags": ["密集補給站"], "hot_score": 69 },
+    { "id": "gu_tumon_bay", "timezone": "Pacific/Guam", "utc_offset": "UTC+10", "city": "杜夢", "country": "關島", "name": "杜夢灣", "lat": 13.5113, "lng": 144.8048, "tags": ["熱門"], "hot_score": 60 },
+
+    { "id": "nc_noumea_cocotiers", "timezone": "Pacific/Noumea", "utc_offset": "UTC+11", "city": "努美阿", "country": "新喀里多尼亞", "name": "椰子樹廣場", "lat": -22.2758, "lng": 166.4580, "tags": ["熱門"], "hot_score": 35 },
+
+    { "id": "nz_auckland_skytower", "timezone": "Pacific/Auckland", "utc_offset": "UTC+12", "city": "奧克蘭", "country": "紐西蘭", "name": "天空塔周邊", "lat": -36.8485, "lng": 174.7622, "tags": ["熱門", "密集補給站"], "hot_score": 75 },
+    { "id": "fj_suva_center", "timezone": "Pacific/Fiji", "utc_offset": "UTC+12", "city": "蘇瓦", "country": "斐濟", "name": "蘇瓦市中心", "lat": -18.1416, "lng": 178.4419, "tags": ["熱門"], "hot_score": 33 },
+
+    { "id": "to_nukualofa_center", "timezone": "Pacific/Tongatapu", "utc_offset": "UTC+13", "city": "努瓜婁發", "country": "東加", "name": "努瓜婁發市中心", "lat": -21.1394, "lng": -175.2049, "tags": ["熱門"], "hot_score": 25 },
+
+    { "id": "ki_kiritimati_london", "timezone": "Pacific/Kiritimati", "utc_offset": "UTC+14", "city": "聖誕島", "country": "吉里巴斯", "name": "聖誕島倫敦村", "lat": 1.9860, "lng": -157.4750, "tags": ["熱門"], "hot_score": 20 }
+  ]
+}
